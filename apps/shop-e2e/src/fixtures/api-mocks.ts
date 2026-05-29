@@ -2,6 +2,19 @@ import { Page } from '@playwright/test';
 import { mockProducts } from './products';
 
 export async function setupApiMocks(page: Page) {
+  // Mock GET /api/app-title
+  await page.route('**/api/app-title', async (route) => {
+    if (route.request().method() === 'GET') {
+      await route.fulfill({
+        status: 200,
+        contentType: 'application/json',
+        body: JSON.stringify('PolyShopping'),
+      });
+    } else {
+      await route.continue();
+    }
+  });
+
   // Mock GET /api/products
   await page.route('**/api/products', async (route) => {
     if (route.request().method() === 'GET') {
