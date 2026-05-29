@@ -26,7 +26,7 @@
     "react-dom": "^19.0.0",
     "react-router": "^7.2.0",
     "react-router-dom": "^7.9.6",
-    "@juristr/tusky-design": "file:./.polygraph-packages/juristr-tusky-design-1.1.0-beta.4-pg.extract-design-system-component-ca6b1662-4cf92301.1780064690947.tgz"
+    "@juristr/tusky-design": "file:./.polygraph-packages/juristr-tusky-design-1.1.0-beta.4-pg.extract-design-system-component-ca6b1662-4cf92301.1780065302372.tgz"
   },
   "devDependencies": {
     "@eslint/js": "^9.8.0",
